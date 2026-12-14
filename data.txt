@@ -6,6 +6,7 @@ User: kali | Date: 2026-12-14 11:35:04
 
 [+] SYSTEM INFORMATION (OS & Kernel)
 Linux kali 6.19.14+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 6.19.14-1+kali1 (2026-05-05) x86_64 GNU/Linux
+
 *========================*
 
 [+] HARDWARE (CPU & RAM)

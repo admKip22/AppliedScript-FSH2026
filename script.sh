@@ -9,7 +9,7 @@ echo -e "*=========================*${XX}"
 echo -e "\n${GREEN}[+] SYSTEM INFORMATION (OS & Kernel)${XX}"
 uname -a
 
-
+echo ""
 echo "*========================*"
 
 echo -e "\n${GREEN}[+] HARDWARE (CPU & RAM)${XX}"
