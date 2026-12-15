@@ -1,7 +1,10 @@
 #!/bin/bash
 clear
-echo -e
-echo "${BLUE}*=========================*"
+RED='\e[31m'
+BLUE='\e[34m'
+GREEN='\e[32m'
+
+echo -e "${BLUE}*=========================*"
 echo "RECON SCRIPT - LINUX"
 echo "User: $USER | Date: $(date '+%Y-%m-%d %H:%M:%S')"
 echo -e "*=========================*${XX}"
