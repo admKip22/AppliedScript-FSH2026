@@ -1,1 +1,2 @@
-# Mina script från AS20 på FSH!
+# My scripts from AS20 at FSH!
+![Screenshot](dump.png)
