@@ -1,4 +1,7 @@
-!(av-test-dump.png)
-!(telemetry-dump.png)
-!(defender-dump.png)
-!(vt-dump.png)
+![Av-test dump](av-test-dump.png)
+#
+![Get telemetry dump](telemetry-dump.png)
+#
+![Windows defender dump](defender-dump.png)
+#
+![Virus total dump](vt-dump.png)
